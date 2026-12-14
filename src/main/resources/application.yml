@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/lending}
+    username: ${DB_USER:lending}
+    password: ${DB_PASSWORD:lending}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update # workshop shortcut; use Flyway/Liquibase in real projects
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
