@@ -1,0 +1,5 @@
+com/workshop/lending/LoanController.class
+com/workshop/lending/LendingApplication.class
+com/workshop/lending/LoanRepository.class
+com/workshop/lending/LoanController$BorrowRequest.class
+com/workshop/lending/Loan.class
